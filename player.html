@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julkalendern Player</title>
+<style>
+:root{--bg:#f6f4ef;--panel:#fff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e3e0d8;--sv:#0b5cad;--en:#7a4b00;--hi:#fff3c4;--ok:#2e7d32;}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--panel:#1f2125;--ink:#ececec;--muted:#9a9aa2;--line:#2e3036;--sv:#7fb8ff;--en:#f0c27a;--hi:#3a3420;--ok:#7bd88f;}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+button,select{font:inherit;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+label{color:var(--muted);font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--muted)}
+[hidden]{display:none!important}
+
+/* episode list */
+#home{flex:1;overflow-y:auto;padding:20px 16px}
+#home h1{margin:0 0 4px;font-size:1.6em}
+#eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:16px}
+.ep{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:4px}
+.ep:hover{border-color:var(--sv)}
+.ep .n{font-size:13px;color:var(--muted)}
+.ep .t{font-weight:600;font-size:1.05em}
+.ep .s{font-size:13px;color:var(--muted)}
+.ep .s.done{color:var(--ok)}
+.ep.bad{cursor:default;opacity:.65}
+.bar{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sv)}
+
+/* player */
+#player{flex:1;min-height:0;display:flex;flex-direction:column}
+header{flex:none;background:var(--bg);padding:12px 16px;border-bottom:1px solid var(--line)}
+#epTitle{font-weight:600}
+audio{width:100%;margin-top:8px}
+#now{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-height:110px}
+#now .sv{color:var(--sv);font-size:1.55em;font-weight:600}
+#now .en{color:var(--en);font-size:1.15em;margin-top:6px}
+.hideEn #now .en,.hideEn td.en{filter:blur(6px)}
+.hideEn #now .en:hover,.hideEn td.en:hover{filter:none}
+main{flex:1;min-height:0;overflow-y:auto;padding:0 16px;position:relative}
+table{width:100%;border-collapse:collapse;margin:12px 0 40vh}
+td{vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}
+td.t{color:var(--muted);font-size:13px;white-space:nowrap;width:1%}
+td.sv{color:var(--sv)} td.en{color:var(--en)}
+tr.cur td{background:var(--hi)}
+.help{color:var(--muted);font-size:13px;margin-top:6px}
+@media (max-width:600px){td.t{display:none}#now .sv{font-size:1.3em}}
+</style>
+</head>
+<body>
+
+<section id="home">
+  <h1>Julkalendern</h1>
+  <div class="muted" id="status">Looking for episodes…</div>
+  <div class="row" id="manual" hidden style="margin-top:10px">
+    <button id="pickDir">Choose the “files” folder…</button>
+  </div>
+  <div id="eps"></div>
+</section>
+
+<section id="player" hidden>
+  <header>
+    <div class="row"><button id="back">← Episodes</button><span id="epTitle"></span></div>
+    <audio id="audio" controls></audio>
+    <div class="row" style="margin-top:6px">
+      <button id="prev">⏮ Prev line</button>
+      <button id="replay">🔁 Replay line</button>
+      <button id="next">Next line ⏭</button>
+      <label>Speed <select id="rate"><option>0.6</option><option>0.75</option><option>0.9</option><option selected>1</option><option>1.25</option></select></label>
+      <label><input type="checkbox" id="hideEn"> Blur English (hover to peek)</label>
+      <label><input type="checkbox" id="pauseEach"> Pause after each line</label>
+    </div>
+    <div id="now"><div class="sv"></div><div class="en"></div></div>
+    <div class="help">Keys: Space play/pause · ← / → previous/next line · R replay line · E blur English · Click any line to jump there.</div>
+  </header>
+  <main><table id="list"></table></main>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const audio=$('audio');
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+
+/* ---------- finding episodes ---------- */
+// Each source entry: {name, url()} -> url() returns a promise of a URL usable by audio/fetch
+let episodes=[];
+
+function groupFiles(entries){
+  const by={};
+  for(const e of entries){
+    const n=e.name, low=n.toLowerCase();
+    let base,kind;
+    if(/\.(mp3|m4a|ogg|wav)$/.test(low)){base=n.replace(/\.[^.]+$/,'');kind='audio'}
+    else if(/_translated_en\.(srt|vtt)$/.test(low)){base=n.replace(/_translated_en\.[^.]+$/i,'');kind='en'}
+    else if(/\.(srt|vtt)$/.test(low)){base=n.replace(/\.[^.]+$/,'');kind='sv'}
+    else continue;
+    (by[base]??={base})[kind]=e;
+  }
+  return Object.values(by).map(g=>{
+    const m=g.base.match(/del_(\d+)_(.+?)_(\d{8})_\d+$/i);
+    const num=m?+m[1]:null;
+    let title=m?m[2].replace(/_/g,' '):g.base.replace(/_/g,' ');
+    title=title.charAt(0).toUpperCase()+title.slice(1);
+    const date=m?`${m[3].slice(0,4)}-${m[3].slice(4,6)}-${m[3].slice(6)}`:'';
+    return {...g,num,title,date};
+  }).sort((a,b)=>(a.num??999)-(b.num??999)||a.base.localeCompare(b.base));
+}
+
+async function fromServer(){
+  // works when opened via the launcher (python http.server directory listing)
+  const r=await fetch('files/',{cache:'no-store'});
+  if(!r.ok)throw new Error('no listing');
+  const doc=new DOMParser().parseFromString(await r.text(),'text/html');
+  const names=[...doc.querySelectorAll('a[href]')].map(a=>decodeURIComponent(a.getAttribute('href'))).filter(h=>!h.includes('/'));
+  return names.map(n=>({name:n,url:async()=>'files/'+encodeURIComponent(n)}));
+}
+async function fromDirHandle(dir){
+  const out=[];
+  for await(const [name,h] of dir.entries()){
+    if(h.kind==='file')out.push({name,url:async()=>URL.createObjectURL(await h.getFile())});
+  }
+  return out;
+}
+
+function renderList(){
+  const box=$('eps');box.innerHTML='';
+  const complete=episodes.filter(e=>e.audio&&e.sv).length;
+  $('status').textContent=episodes.length
+    ? `${complete} episode${complete==1?'':'s'} ready. Drop new files into the “files” folder and refresh this page.`
+    : 'No episodes found yet. Put the .mp3 and the two .srt files for each episode in the “files” folder, then refresh.';
+  for(const e of episodes){
+    const b=document.createElement('button');b.className='ep';
+    const missing=['audio','sv','en'].filter(k=>!e[k]).map(k=>({audio:'mp3',sv:'Swedish .srt',en:'English .srt'})[k]);
+    const p=store.get('pos:'+e.base,null);
+    let st,cls='s';
+    if(!e.audio||!e.sv){b.classList.add('bad');st='Missing: '+missing.join(', ')}
+    else if(p&&p.done){st='✓ Finished';cls+=' done'}
+    else if(p&&p.t>5){st=`Resume at ${fmt(p.t)}`}
+    else st=missing.length?'Missing: '+missing.join(', '):'Not started';
+    b.innerHTML=`<span class="n"></span><span class="t"></span><span class="${cls}"></span>`;
+    b.children[0].textContent=(e.num!=null?`Del ${e.num}`:'')+(e.date?` · ${e.date}`:'');
+    b.children[1].textContent=e.title;
+    b.children[2].textContent=st;
+    if(p&&p.d&&!p.done){const bar=document.createElement('div');bar.className='bar';bar.innerHTML=`<i style="width:${Math.min(100,p.t/p.d*100)}%"></i>`;b.appendChild(bar)}
+    if(e.audio&&e.sv)b.onclick=()=>openEpisode(e);
+    box.appendChild(b);
+  }
+}
+
+async function init(){
+  try{episodes=groupFiles(await fromServer());renderList()}
+  catch{
+    $('status').textContent='Opened directly from disk, so the page can’t see the folder on its own. Use “Start player.bat” instead, or pick the folder:';
+    $('manual').hidden=false;
+  }
+}
+$('pickDir').onclick=async()=>{
+  if(!window.showDirectoryPicker){alert('This browser can’t open folders. Use Chrome or Edge, or run “Start player.bat”.');return}
+  try{const d=await showDirectoryPicker();episodes=groupFiles(await fromDirHandle(d));$('manual').hidden=true;renderList()}catch{}
+};
+
+/* ---------- player ---------- */
+let cues=[],cur=-1,stopAt=null,ep=null;
+
+function parseTime(s){const m=s.trim().replace(',','.').match(/(?:(\d+):)?(\d+):(\d+(?:\.\d+)?)/);return m?(+(m[1]||0))*3600+(+m[2])*60+(+m[3]):0}
+function parseSubs(text){
+  const out=[];
+  text.replace(/\r/g,'').split(/\n\s*\n/).forEach(b=>{
+    const lines=b.split('\n').filter(l=>l.trim()!=='');
+    const i=lines.findIndex(l=>l.includes('-->'));
+    if(i<0)return;
+    const [a,z]=lines[i].split('-->');
+    out.push({start:parseTime(a),end:parseTime(z),text:lines.slice(i+1).join(' ').replace(/<[^>]+>/g,'')});
+  });
+  return out;
+}
+function fmt(t){const m=Math.floor(t/60),s=Math.floor(t%60);return m+':'+String(s).padStart(2,'0')}
+async function readText(entry){return entry?(await fetch(await entry.url(),{cache:'no-store'})).text():''}
+
+async function openEpisode(e){
+  ep=e;
+  $('home').hidden=true;$('player').hidden=false;
+  $('epTitle').textContent=(e.num!=null?`Del ${e.num}: `:'')+e.title;
+  document.title=$('epTitle').textContent;
+  $('now').children[0].textContent='Loading…';$('now').children[1].textContent='';
+  const [sv,en]=await Promise.all([readText(e.sv),readText(e.en)]);
+  build(parseSubs(sv),parseSubs(en));
+  // load the whole file into memory so seeking works (the simple local server can't do partial requests)
+  const blob=await (await fetch(await e.audio.url())).blob();
+  if(audio.src.startsWith('blob:'))URL.revokeObjectURL(audio.src);
+  audio.src=URL.createObjectURL(blob);
+  audio.playbackRate=+$('rate').value;
+  const p=store.get('pos:'+e.base,null);
+  audio.addEventListener('loadedmetadata',()=>{if(p&&!p.done&&p.t>5)audio.currentTime=Math.max(0,p.t-3);update()},{once:true});
+}
+function savePos(done){
+  if(!ep||!audio.duration)return;
+  const prev=store.get('pos:'+ep.base,{});
+  store.set('pos:'+ep.base,{t:audio.currentTime,d:audio.duration,done:done||prev.done||audio.currentTime>audio.duration-5});
+}
+$('back').onclick=()=>{savePos();audio.pause();audio.removeAttribute('src');audio.load();ep=null;$('player').hidden=true;$('home').hidden=false;document.title='Julkalendern Player';renderList()};
+audio.addEventListener('ended',()=>savePos(true));
+audio.addEventListener('pause',()=>savePos());
+setInterval(()=>{if(!audio.paused)savePos()},5000);
+window.addEventListener('beforeunload',()=>savePos());
+
+function build(sv,en){
+  cues=sv.map(c=>{
+    const ov=en.filter(e=>e.start<c.end-0.05&&e.end>c.start+0.05);
+    return {...c,en:ov.map(e=>e.text).join(' ')};
+  });
+  const tb=$('list');tb.innerHTML='';
+  cues.forEach((c,i)=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td class="t">${fmt(c.start)}</td><td class="sv"></td><td class="en"></td>`;
+    tr.children[1].textContent=c.text;tr.children[2].textContent=c.en;
+    tr.onclick=()=>{seekTo(i);audio.play()};
+    tb.appendChild(tr);c.row=tr;
+  });
+  cur=-1;$('now').children[0].textContent='Press play.';
+  document.querySelector('main').scrollTop=0;
+}
+
+function indexAt(t){let k=-1;for(let i=0;i<cues.length;i++){if(cues[i].start<=t+0.01)k=i;else break}return k}
+function update(){
+  const t=audio.currentTime;
+  if(stopAt!==null&&t>=stopAt){audio.pause();stopAt=null}
+  const k=indexAt(t);
+  if(k!==cur){
+    if($('pauseEach').checked&&cur>=0&&k===cur+1&&!audio.paused){audio.pause();audio.currentTime=cues[k].start;}
+    if(cur>=0&&cues[cur])cues[cur].row.classList.remove('cur');
+    cur=k;
+    if(k>=0){
+      cues[k].row.classList.add('cur');
+      const m=document.querySelector('main'),r=cues[k].row;
+      m.scrollTo({top:r.offsetTop-m.clientHeight/3,behavior:'smooth'});
+      $('now').children[0].textContent=cues[k].text;
+      $('now').children[1].textContent=cues[k].en;
+    }
+  }
+}
+audio.addEventListener('timeupdate',update);
+setInterval(()=>{if(!audio.paused)update()},100);
+function seekTo(i){if(!cues.length)return;i=Math.max(0,Math.min(cues.length-1,i));audio.currentTime=cues[i].start;stopAt=null;update()}
+function replay(){if(cur<0)return;audio.currentTime=cues[cur].start;stopAt=cues[cur].end;audio.play()}
+$('prev').onclick=()=>seekTo(cur-1);
+$('next').onclick=()=>seekTo(cur+1);
+$('replay').onclick=replay;
+$('rate').onchange=e=>{audio.playbackRate=+e.target.value;store.set('rate',e.target.value)};
+$('hideEn').onchange=e=>{document.body.classList.toggle('hideEn',e.target.checked);store.set('hideEn',e.target.checked)};
+$('pauseEach').onchange=e=>store.set('pauseEach',e.target.checked);
+$('rate').value=store.get('rate','1');
+if(store.get('hideEn',false)){$('hideEn').checked=true;document.body.classList.add('hideEn')}
+$('pauseEach').checked=store.get('pauseEach',false);
+document.addEventListener('keydown',e=>{
+  if($('player').hidden)return;
+  if(e.target.tagName==='SELECT')return;
+  if(e.code==='Space'){e.preventDefault();audio.paused?audio.play():audio.pause()}
+  else if(e.key==='ArrowLeft'){e.preventDefault();seekTo(cur-1)}
+  else if(e.key==='ArrowRight'){e.preventDefault();seekTo(cur+1)}
+  else if(e.key==='r'||e.key==='R')replay();
+  else if(e.key==='e'||e.key==='E'){$('hideEn').click()}
+});
+
+init();
+</script>
+</body>
+</html>
