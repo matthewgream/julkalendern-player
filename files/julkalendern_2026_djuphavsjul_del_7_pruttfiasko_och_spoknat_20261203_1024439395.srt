@@ -1,6 +1,6 @@
 1
 00:00:01,536 --> 00:00:03,716
-Speaker 1: Åh, välkommen tillbaka!
+Åh, välkommen tillbaka!
 
 2
 00:00:03,716 --> 00:00:08,916
@@ -18,7 +18,7 @@ Här är sjunde delen av djupa avsjul.
 
 5
 00:00:30,720 --> 00:00:31,860
-Speaker 2: Kom närmar du med mikrofollen?
+Kom närmar du med mikrofollen?
 
 6
 00:00:31,860 --> 00:00:32,860
@@ -67,7 +67,7 @@ Lycka till!
 
 17
 00:00:57,312 --> 00:01:00,380
-Speaker 3: Allgått brukar länkta
+Allgått brukar länkta
 efter ljusfria fåvänder.
 
 18
@@ -82,7 +82,7 @@ Valma sa innan hon försvann.
 
 20
 00:01:08,420 --> 00:01:11,420
-Speaker 4: Du får din kapselklocka
+Du får din kapselklocka
 och låta oss som knap.
 
 21
@@ -100,7 +100,7 @@ Och så är vi att prut.
 
 24
 00:01:23,420 --> 00:01:25,620
-Speaker 3: De skulle ju ha gjort det här tillsammans.
+De skulle ju ha gjort det här tillsammans.
 
 25
 00:01:26,020 --> 00:01:29,620
@@ -136,7 +136,7 @@ desto mer trasslar de inser.
 
 32
 00:01:49,788 --> 00:01:51,988
-Speaker 4: Lassna, han kom loss!
+Lassna, han kom loss!
 
 33
 00:01:54,788 --> 00:01:58,388
@@ -145,7 +145,7 @@ bara att råla tis.
 
 34
 00:01:58,848 --> 00:02:02,248
-Speaker 3: Sara gasar och gasar, men inget händer.
+Sara gasar och gasar, men inget händer.
 
 35
 00:02:02,248 --> 00:02:03,808
@@ -153,7 +153,7 @@ Oh, oh, oh!
 
 36
 00:02:03,808 --> 00:02:07,248
-Speaker 1: Vet du hur hon låter som
+Vet du hur hon låter som
 en gamla tvättmakkin?
 
 37
@@ -170,11 +170,11 @@ Vitt förbaskades kväll.
 
 40
 00:02:19,872 --> 00:02:23,212
-Speaker 4: Zara! Zara, sluta gasa!
+Zara! Zara, sluta gasa!
 
 41
 00:02:23,212 --> 00:02:25,532
-Speaker 5: Ja, ja, ja.
+Ja, ja, ja.
 
 42
 00:02:25,532 --> 00:02:28,092
@@ -182,7 +182,7 @@ Det kanske är klokt.
 
 43
 00:02:28,092 --> 00:02:31,852
-Speaker 4: Det går ju inte! Det kommer inte loss!
+Det går ju inte! Det kommer inte loss!
 
 44
 00:02:31,852 --> 00:02:34,492
@@ -190,7 +190,7 @@ Vad ska vi göra?
 
 45
 00:02:34,492 --> 00:02:37,692
-Speaker 5: Jag vet faktiskt inte.
+Jag vet faktiskt inte.
 
 46
 00:02:37,692 --> 00:02:43,772
@@ -218,7 +218,7 @@ Eller urbåtar. Spöknät.
 
 52
 00:03:02,688 --> 00:03:05,668
-Speaker 4: Gäda skitfiskar!
+Gäda skitfiskar!
 
 53
 00:03:06,168 --> 00:03:08,168
@@ -230,7 +230,7 @@ Ni sa, hit pappa, hit båt!
 
 55
 00:03:15,168 --> 00:03:19,168
-Speaker 5: Valma... Jag ville bara hitta pappa.
+Valma... Jag ville bara hitta pappa.
 
 56
 00:03:24,768 --> 00:03:26,668
@@ -262,7 +262,7 @@ Det är..
 
 63
 00:03:45,148 --> 00:03:47,148
-Speaker 6: Alla hade lämnat ett meddelande.
+Alla hade lämnat ett meddelande.
 
 64
 00:03:47,148 --> 00:03:51,148
@@ -292,7 +292,7 @@ Försöder jag? Jag kan bara ringa.
 
 70
 00:04:05,268 --> 00:04:08,948
-Speaker 4: Jag ringer honom. Jag vet vad vi ska göra.
+Jag ringer honom. Jag vet vad vi ska göra.
 
 71
 00:04:09,028 --> 00:04:11,988
@@ -300,7 +300,7 @@ Ring Ajot.
 
 72
 00:04:12,192 --> 00:04:16,776
-Speaker 3: Alliot sitter i Kapsens skolens aula.
+Alliot sitter i Kapsens skolens aula.
 
 73
 00:04:16,856 --> 00:04:20,496
@@ -313,7 +313,7 @@ Allt fängel.
 
 75
 00:04:22,896 --> 00:04:28,432
-Speaker 7: Förlåt. Senast i förra
+Förlåt. Senast i förra
 veckobrevet påminder jag om detta.
 
 76
@@ -359,15 +359,15 @@ Så vad har du hittat på?
 
 86
 00:04:49,248 --> 00:04:53,348
-Speaker 5: Alltså, det är bara en liten rolig grej.
+Alltså, det är bara en liten rolig grej.
 
 87
 00:04:53,348 --> 00:04:55,548
-Speaker 7: Alltså vad sa jag precis?
+Alltså vad sa jag precis?
 
 88
 00:04:55,548 --> 00:04:57,599
-Speaker 5: Förlåt. Alla
+Förlåt. Alla
 
 89
 00:04:57,679 --> 00:05:04,348
@@ -381,11 +381,11 @@ får ringa mig i skolan.
 
 91
 00:05:06,948 --> 00:05:07,948
-Speaker 7: Ja precis.
+Ja precis.
 
 92
 00:05:07,948 --> 00:05:11,348
-Speaker 5: Men alla är ju vård när vi
+Men alla är ju vård när vi
 har klockan att prata med oss.
 
 93
@@ -398,7 +398,7 @@ Men jag tänkte att det vore kul.
 
 95
 00:05:18,336 --> 00:05:21,348
-Speaker 3: Kanske har du någång
+Kanske har du någång
 också tänkt ut ett skämt
 
 96
@@ -408,7 +408,7 @@ skratte till att du fick kramp i magen?
 
 97
 00:05:26,836 --> 00:05:29,836
-Speaker 5: Jag tänkte att det var kul.
+Jag tänkte att det var kul.
 
 98
 00:05:29,836 --> 00:05:34,036
@@ -417,16 +417,16 @@ kapselklockan och dibs av...
 
 99
 00:05:34,036 --> 00:05:39,856
-Speaker 2: God morgon Alja och kul kul på dig!
+God morgon Alja och kul kul på dig!
 
 100
 00:05:39,936 --> 00:05:42,840
-Speaker 3: Men sen är du dradig i ett
+Men sen är du dradig i ett
 skämt från någon annan.
 
 101
 00:05:42,840 --> 00:05:46,740
-Speaker 2: Alliottsvans, du är det smartaste
+Alliottsvans, du är det smartaste
 och bästa barnet i Kopsel.
 
 102
@@ -435,16 +435,16 @@ Tack för... Tack!
 
 103
 00:05:48,240 --> 00:05:51,740
-Speaker 3: Ja, då är det plötsligt inte lika roligt.
+Ja, då är det plötsligt inte lika roligt.
 
 104
 00:05:51,740 --> 00:05:57,440
-Speaker 7: Alliot, har du fått vår chefsteknolog
+Alliot, har du fått vår chefsteknolog
 att prata och prutta i din klocka?
 
 105
 00:05:57,440 --> 00:06:01,240
-Speaker 5: Nej, alltså,
+Nej, alltså,
 det är inte knåtsrustpryck dit.
 
 106
@@ -458,16 +458,16 @@ som gör det åt som knartrust.
 
 108
 00:06:07,392 --> 00:06:11,572
-Speaker 7: Du har lyckats programmera
+Du har lyckats programmera
 om kapsacklockan.
 
 109
 00:06:11,652 --> 00:06:14,332
-Speaker 5: Ja, det är månteligt.
+Ja, det är månteligt.
 
 110
 00:06:14,412 --> 00:06:19,852
-Speaker 7: Jag försöker förstå varför du
+Jag försöker förstå varför du
 trodde att det här var roligt.
 
 111
@@ -488,7 +488,7 @@ Behöver jag säga det igen? Förlåt.
 
 115
 00:06:31,392 --> 00:06:35,292
-Speaker 4: Svara då, Alliot! Jag behöver dig!
+Svara då, Alliot! Jag behöver dig!
 
 116
 00:06:35,292 --> 00:06:37,292
@@ -504,7 +504,7 @@ Det är inte Alliot.
 
 119
 00:06:41,292 --> 00:06:43,292
-Speaker 3: Nej, det är inte alliot.
+Nej, det är inte alliot.
 
 120
 00:06:43,292 --> 00:06:47,292
@@ -513,7 +513,7 @@ aktiverat sig hennes kapseklocke.
 
 121
 00:06:47,292 --> 00:06:49,292
-Speaker 6: Avstång till, pappas!
+Avstång till, pappas!
 
 122
 00:06:50,304 --> 00:06:52,208
@@ -521,7 +521,7 @@ Ett hundra meter.
 
 123
 00:06:52,208 --> 00:06:54,208
-Speaker 4: Pappa är hundrameter bort!
+Pappa är hundrameter bort!
 
 124
 00:06:54,208 --> 00:06:55,208
@@ -562,7 +562,7 @@ Det är fönster?
 
 133
 00:07:09,152 --> 00:07:12,152
-Speaker 5: Nej, nej, jag ser,
+Nej, nej, jag ser,
 men jag ser ju så dåligt så att...
 
 134
@@ -575,7 +575,7 @@ Avstånd till pappa 25 meter.
 
 136
 00:07:17,152 --> 00:07:19,152
-Speaker 4: Det är ett ljus där.
+Det är ett ljus där.
 
 137
 00:07:19,152 --> 00:07:20,152
@@ -591,12 +591,12 @@ Ja, kanske när du säger det.
 
 140
 00:07:24,096 --> 00:07:28,200
-Speaker 3: Ja, långt bort i havet
+Ja, långt bort i havet
 smörkar lysa någonting.
 
 141
 00:07:28,700 --> 00:07:30,200
-Speaker 4: Din U-Båt!
+Din U-Båt!
 
 142
 00:07:30,500 --> 00:07:32,500
@@ -604,12 +604,12 @@ Hallå! Hallå.
 
 143
 00:07:33,000 --> 00:07:38,200
-Speaker 3: Den andra U-boten kommer närmare och
+Den andra U-boten kommer närmare och
 närmare tills den är alldeles öva då.
 
 144
 00:07:39,072 --> 00:07:41,852
-Speaker 4: Tänk om ni pappa!
+Tänk om ni pappa!
 Kan det vara uppåt som han tog?
 
 145
@@ -634,11 +634,11 @@ Men jag fattar inte.
 
 150
 00:07:50,012 --> 00:07:54,356
-Speaker 3: Pappa! Men den andra ubåten stannar inte.
+Pappa! Men den andra ubåten stannar inte.
 
 151
 00:07:54,356 --> 00:07:57,356
-Speaker 4: Men ta högtalaren! Pappa!
+Men ta högtalaren! Pappa!
 
 152
 00:07:58,464 --> 00:08:00,364
@@ -658,11 +658,11 @@ Stammer!
 
 156
 00:08:15,552 --> 00:08:17,852
-Speaker 3: och sen försvinna bort i mörkret.
+och sen försvinna bort i mörkret.
 
 157
 00:08:28,224 --> 00:08:33,564
-Speaker 1: Alltså hur kan pappamande inte höra
+Alltså hur kan pappamande inte höra
 när hans dotter ropar på honom?
 
 158

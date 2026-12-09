@@ -1,6 +1,6 @@
 1
 00:00:00,864 --> 00:00:02,688
-Speaker 1: Sara, gamlingen du vet,
+Sara, gamlingen du vet,
 
 2
 00:00:02,767 --> 00:00:07,764
@@ -21,7 +21,7 @@ Här är fjärdedelen av djupavsjul.
 
 6
 00:00:28,704 --> 00:00:31,404
-Speaker 2: Välkommen till det vad sämre för museet.
+Välkommen till det vad sämre för museet.
 
 7
 00:00:31,404 --> 00:00:34,404
@@ -35,7 +35,7 @@ teknik på allt en bråd.
 
 9
 00:00:38,404 --> 00:00:40,404
-Speaker 3: Är du säker att beret är?
+Är du säker att beret är?
 
 10
 00:00:40,404 --> 00:00:43,404
@@ -43,16 +43,16 @@ Ja, beret i allt är!
 
 11
 00:00:43,404 --> 00:00:44,784
-Speaker 1: Längre in i honom.
+Längre in i honom.
 
 12
 00:00:44,784 --> 00:00:48,784
-Speaker 3: Och du är säker på att de skulle
+Och du är säker på att de skulle
 kunna ta oss upp till pappa.
 
 13
 00:00:48,784 --> 00:00:53,979
-Speaker 4: Valma och Alliot har smit det
+Valma och Alliot har smit det
 med Sara in på Kapsens museum om,
 
 14
@@ -61,12 +61,12 @@ ja, att det var sämre förr.
 
 15
 00:00:56,284 --> 00:01:00,784
-Speaker 2: Är du redo för den
+Är du redo för den
 fruktansvärda förr i tiden tida?
 
 16
 00:01:01,344 --> 00:01:04,044
-Speaker 4: Men säg att det är fullt av gamle saker.
+Men säg att det är fullt av gamle saker.
 
 17
 00:01:04,044 --> 00:01:07,644
@@ -74,7 +74,7 @@ Minnen från en människan bodde på ytan.
 
 18
 00:01:08,736 --> 00:01:12,236
-Speaker 2: Under århundra kämpade man mot naturen,
+Under århundra kämpade man mot naturen,
 
 19
 00:01:12,672 --> 00:01:16,036
@@ -92,7 +92,7 @@ att det var sämre förr.
 
 22
 00:01:23,036 --> 00:01:27,836
-Speaker 3: –Och, tackar, ståm. –Jag är i det.
+–Och, tackar, ståm. –Jag är i det.
 
 23
 00:01:27,836 --> 00:01:30,436
@@ -100,7 +100,7 @@ Speaker 3: –Och, tackar, ståm. –Jag är i det.
 
 24
 00:01:30,436 --> 00:01:35,036
-Speaker 2: Till sist gjorde människorna
+Till sist gjorde människorna
 det enda rätta och lämnade ytan.
 
 25
@@ -124,7 +124,7 @@ Här nere i Kapseen har vi det så bra.
 
 29
 00:01:52,704 --> 00:01:53,904
-Speaker 3: Rengar!
+Rengar!
 
 30
 00:01:54,624 --> 00:01:56,524
@@ -137,7 +137,7 @@ Jag svarar inte.
 
 32
 00:01:57,724 --> 00:01:58,824
-Speaker 4: Kom nu!
+Kom nu!
 
 33
 00:01:58,824 --> 00:02:01,724
@@ -146,7 +146,7 @@ att vi är drogrömmet.
 
 34
 00:02:01,724 --> 00:02:03,324
-Speaker 3: Kom! Varför är hon där?
+Kom! Varför är hon där?
 
 35
 00:02:03,324 --> 00:02:04,524
@@ -154,11 +154,11 @@ Ja, men kom.
 
 36
 00:02:07,200 --> 00:02:09,100
-Speaker 4: Hälsa fint på Berit!
+Hälsa fint på Berit!
 
 37
 00:02:09,100 --> 00:02:10,440
-Speaker 3: Eh, var är den?
+Eh, var är den?
 
 38
 00:02:10,440 --> 00:02:11,360
@@ -166,11 +166,11 @@ Det är ingen här.
 
 39
 00:02:11,360 --> 00:02:14,040
-Speaker 4: Jo, på andra sidan glaset!
+Jo, på andra sidan glaset!
 
 40
 00:02:14,040 --> 00:02:19,520
-Speaker 2: Kvar i samma sluss som den
+Kvar i samma sluss som den
 använde den 24 maj 2036
 
 41
@@ -184,7 +184,7 @@ att vi aldrig kommer behöva den igen.
 
 43
 00:02:31,240 --> 00:02:35,724
-Speaker 3: Va? Jag trodde Beret var
+Va? Jag trodde Beret var
 någon som kunde hjälpa oss.
 
 44
@@ -193,7 +193,7 @@ Inte någon, NÅGOT som kan hjälpa os.
 
 45
 00:02:41,924 --> 00:02:45,124
-Speaker 4: Nej, Beret, alltså en mycket gammel U-Båt.
+Nej, Beret, alltså en mycket gammel U-Båt.
 
 46
 00:02:45,124 --> 00:02:48,924
@@ -202,7 +202,7 @@ det är den tunga slussporten.
 
 47
 00:02:48,924 --> 00:02:51,359
-Speaker 3: Tekniker har bort.
+Tekniker har bort.
 
 48
 00:02:51,439 --> 00:02:57,924
@@ -219,19 +219,19 @@ Sluss! Vad är en sluss?
 
 51
 00:03:03,248 --> 00:03:06,248
-Speaker 5: Det är vägen ut ur kappsen!
+Det är vägen ut ur kappsen!
 
 52
 00:03:06,248 --> 00:03:09,248
-Speaker 3: Wow! Tummingpappa åkte ut här!
+Wow! Tummingpappa åkte ut här!
 
 53
 00:03:09,248 --> 00:03:13,248
-Speaker 5: Vad jag vet så finns det bara en väg ut!
+Vad jag vet så finns det bara en väg ut!
 
 54
 00:03:13,248 --> 00:03:17,248
-Speaker 3: På en bil här ser man att om en
+På en bil här ser man att om en
 ubåt ska ut stängs först slussborden
 
 55
@@ -271,7 +271,7 @@ Men det är hon som redan gjort!
 
 63
 00:03:42,112 --> 00:03:45,112
-Speaker 5: Så, steg in, stig in!
+Så, steg in, stig in!
 
 64
 00:03:45,112 --> 00:03:49,112
@@ -279,7 +279,7 @@ Oj! Men där ska jag tända, så!
 
 65
 00:03:54,336 --> 00:03:58,236
-Speaker 4: I den lille urbåten finns
+I den lille urbåten finns
 seten för passagerare
 
 66
@@ -289,7 +289,7 @@ knappar och spakar längst fram.
 
 67
 00:04:03,236 --> 00:04:07,236
-Speaker 5: Ja, det här är berit som vi åkte ner i!
+Ja, det här är berit som vi åkte ner i!
 
 68
 00:04:07,236 --> 00:04:11,236
@@ -297,12 +297,12 @@ Oj! Lite damm, ja det bara.
 
 69
 00:04:11,236 --> 00:04:13,236
-Speaker 3: Men alla kan väl inte
+Men alla kan väl inte
 åka med från utan är.
 
 70
 00:04:13,584 --> 00:04:18,584
-Speaker 5: Nej, de flesta var ju redan
+Nej, de flesta var ju redan
 i kapsen när den sänktes ner.
 
 71
@@ -312,11 +312,11 @@ vi kommer berig.
 
 72
 00:04:23,084 --> 00:04:24,584
-Speaker 3: Jag tror att jag går ut nu.
+Jag tror att jag går ut nu.
 
 73
 00:04:24,584 --> 00:04:27,084
-Speaker 5: Nej, men jag tycker att du
+Nej, men jag tycker att du
 ska komma in hit allihopa.
 
 74
@@ -334,11 +334,11 @@ Det står bara att det får.
 
 77
 00:04:37,832 --> 00:04:39,832
-Speaker 3: Vilken gammal teknik!
+Vilken gammal teknik!
 
 78
 00:04:41,832 --> 00:04:43,832
-Speaker 5: Gammla beret!
+Gammla beret!
 
 79
 00:04:43,832 --> 00:04:47,832
@@ -355,12 +355,12 @@ Innan vi sjunk ner under ryttan.
 
 82
 00:04:54,816 --> 00:04:58,176
-Speaker 3: Jag tror verkligen att man kan
+Jag tror verkligen att man kan
 åka upp till Itam med Berit.
 
 83
 00:04:58,176 --> 00:05:01,076
-Speaker 5: Det vet man inte om man inte försöker.
+Det vet man inte om man inte försöker.
 
 84
 00:05:01,576 --> 00:05:03,076
@@ -372,7 +372,7 @@ Vad var det för lite bi?
 
 86
 00:05:05,536 --> 00:05:07,136
-Speaker 3: Det är så kul som du
+Det är så kul som du
 skulle trycka på något.
 
 87
@@ -402,12 +402,12 @@ Knott, jag är säkert på att knott kan...
 
 93
 00:05:21,384 --> 00:05:24,384
-Speaker 5: Knott! Knott. Knott...
+Knott! Knott. Knott...
 Jag är så trött på den här...
 
 94
 00:05:24,384 --> 00:05:30,384
-Speaker 6: Dagens kapsel, P. Julens identipåren.
+Dagens kapsel, P. Julens identipåren.
 Julenkänsla om Dagens Känsgrå.
 
 95
@@ -416,7 +416,7 @@ Jula på! Ho ho ho!
 
 96
 00:05:34,384 --> 00:05:40,384
-Speaker 5: Jag skulle göra vad som helst för
+Jag skulle göra vad som helst för
 att få känna en riktig snöfling.
 
 97
@@ -425,7 +425,7 @@ Jag landar på min kinn.
 
 98
 00:05:42,048 --> 00:05:45,952
-Speaker 3: Och jag skulle göra vad som
+Och jag skulle göra vad som
 helst för att titta pappa.
 
 99
@@ -443,11 +443,11 @@ Nej, jag menar bjärrigt. Vi kan väl kolla.
 
 102
 00:05:58,952 --> 00:06:01,952
-Speaker 5: Okej! Vad är det nu? Vad gjorde hon?
+Okej! Vad är det nu? Vad gjorde hon?
 
 103
 00:06:01,952 --> 00:06:02,952
-Speaker 3: Jag tryckte på knappen.
+Jag tryckte på knappen.
 
 104
 00:06:02,952 --> 00:06:04,952
@@ -455,7 +455,7 @@ Vilken knapp det såg start på?
 
 105
 00:06:04,952 --> 00:06:09,952
-Speaker 4: Ja, Sara tryckde på startknappen
+Ja, Sara tryckde på startknappen
 och nu blinkade över.
 
 106
@@ -468,11 +468,11 @@ Slussporten stängs om 60 sekunder.
 
 108
 00:06:17,240 --> 00:06:18,240
-Speaker 3: Va? Oj!
+Va? Oj!
 
 109
 00:06:18,240 --> 00:06:23,040
-Speaker 4: Varsan? Det finns minuter som
+Varsan? Det finns minuter som
 går nästan ut att man märkade.
 
 110
@@ -482,16 +482,16 @@ det händer något varje sekund.
 
 111
 00:06:27,160 --> 00:06:28,720
-Speaker 3: Nej, nej, nejdj!
+Nej, nej, nejdj!
 
 112
 00:06:28,720 --> 00:06:32,760
-Speaker 4: Den tjocka glasporten in till
+Den tjocka glasporten in till
 slussen börjar sacka röra sig.
 
 113
 00:06:32,760 --> 00:06:34,160
-Speaker 5: Det stänges! Ja?
+Det stänges! Ja?
 
 114
 00:06:34,160 --> 00:06:35,320
@@ -528,20 +528,20 @@ Det är samma, så kan ni...
 
 122
 00:06:48,576 --> 00:06:50,576
-Speaker 7: Slusportan stäng om 30 sekunder.
+Slusportan stäng om 30 sekunder.
 
 123
 00:06:50,576 --> 00:06:52,576
-Speaker 5: Jag har inget att förlora.
+Jag har inget att förlora.
 
 124
 00:06:52,576 --> 00:06:56,576
-Speaker 7: Stäng lugn till urbåten
+Stäng lugn till urbåten
 om du inte vill drunkna.
 
 125
 00:06:56,576 --> 00:06:58,576
-Speaker 5: Oj, kom nu!
+Oj, kom nu!
 
 126
 00:06:58,576 --> 00:06:59,576
@@ -553,7 +553,7 @@ Gå ner, jag stannar här.
 
 128
 00:07:02,784 --> 00:07:05,488
-Speaker 4: Valmar försöker tänka att
+Valmar försöker tänka att
 Sara har satt sig till rätta.
 
 129
@@ -567,7 +567,7 @@ Då bestämmer han sig Valmar.
 
 131
 00:07:11,808 --> 00:07:13,708
-Speaker 3: Alla kommer bra.
+Alla kommer bra.
 
 132
 00:07:13,708 --> 00:07:15,708
@@ -652,7 +652,7 @@ Men, Alla, jag...
 
 152
 00:07:56,332 --> 00:07:59,532
-Speaker 4: Alltid! Och i minutens allra sista sekund
+Alltid! Och i minutens allra sista sekund
 
 153
 00:07:59,532 --> 00:08:04,732
@@ -661,15 +661,15 @@ precis innan den smälla igen bakom honom.
 
 154
 00:08:05,568 --> 00:08:06,912
-Speaker 3: Det sitter det!
+Det sitter det!
 
 155
 00:08:06,912 --> 00:08:09,952
-Speaker 7: Var nu? Slussen? Vattenfys?
+Var nu? Slussen? Vattenfys?
 
 156
 00:08:09,952 --> 00:08:12,872
-Speaker 5: Visst, du stänger nu!
+Visst, du stänger nu!
 Annars blir det blöt!
 
 157
@@ -678,7 +678,7 @@ Okej, va?
 
 158
 00:08:16,608 --> 00:08:20,508
-Speaker 4: Valmar tittar en sista gång på
+Valmar tittar en sista gång på
 alliot på andra sidan glasen.
 
 159
@@ -688,7 +688,7 @@ snart känner Valmar hur berigt flyter.
 
 160
 00:08:25,508 --> 00:08:27,508
-Speaker 5: Åh, vad är det nu?
+Åh, vad är det nu?
 
 161
 00:08:27,508 --> 00:08:31,508
@@ -696,11 +696,11 @@ Nu! Nu börjar även tiret!
 
 162
 00:08:31,508 --> 00:08:36,508
-Speaker 7: Automatisk utskjutning om 3, 2, 1!
+Automatisk utskjutning om 3, 2, 1!
 
 163
 00:08:48,768 --> 00:08:50,668
-Speaker 1: Nej!
+Nej!
 
 164
 00:08:50,668 --> 00:08:57,668

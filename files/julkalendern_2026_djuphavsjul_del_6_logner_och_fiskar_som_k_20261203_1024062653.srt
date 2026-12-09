@@ -1,6 +1,6 @@
 1
 00:00:00,960 --> 00:00:03,940
-Speaker 1: Hej, alltså jag hinner inte
+Hej, alltså jag hinner inte
 ens säga glad andra advent.
 
 2
@@ -20,11 +20,11 @@ har vi djup avs julen.
 
 5
 00:00:31,872 --> 00:00:33,772
-Speaker 2: Fnarlöggan och... Vad?
+Fnarlöggan och... Vad?
 
 6
 00:00:33,772 --> 00:00:35,772
-Speaker 3: Tyser! Nej!
+Tyser! Nej!
 
 7
 00:00:35,772 --> 00:00:36,772
@@ -68,11 +68,11 @@ Fyra. Den där, bra!
 
 17
 00:00:49,772 --> 00:00:50,772
-Speaker 2: Tön med...
+Tön med...
 
 18
 00:00:50,772 --> 00:00:52,772
-Speaker 3: Vajstank! Jo!
+Vajstank! Jo!
 
 19
 00:00:52,772 --> 00:00:54,772
@@ -84,7 +84,7 @@ Tren. Tren...
 
 21
 00:01:10,464 --> 00:01:14,032
-Speaker 4: Samtidigt som Valma och
+Samtidigt som Valma och
 Sara kämpar för sin elev,
 
 22
@@ -101,20 +101,20 @@ Fast Valma har sagt att han inte får.
 
 25
 00:01:23,712 --> 00:01:26,932
-Speaker 5: Hallå, jag har förlåt. Skrämde jag dig?
+Hallå, jag har förlåt. Skrämde jag dig?
 
 26
 00:01:27,012 --> 00:01:28,452
-Speaker 3: Nej, hej.
+Nej, hej.
 
 27
 00:01:28,532 --> 00:01:32,172
-Speaker 4: Plötsligt står Valmas mamma,
+Plötsligt står Valmas mamma,
 Millea, framför honom.
 
 28
 00:01:32,928 --> 00:01:34,828
-Speaker 5: Hur mår du? Det ser lite blek ut.
+Hur mår du? Det ser lite blek ut.
 
 29
 00:01:36,828 --> 00:01:38,028
@@ -122,11 +122,11 @@ Vad har du i Valmar då?
 
 30
 00:01:38,496 --> 00:01:41,480
-Speaker 3: Ja, jag vet inte. Exakt.
+Ja, jag vet inte. Exakt.
 
 31
 00:01:41,480 --> 00:01:43,920
-Speaker 5: Nej, då blir jag lite orolig.
+Nej, då blir jag lite orolig.
 
 32
 00:01:43,920 --> 00:01:44,800
@@ -142,11 +142,11 @@ Har ni bråkat eller?
 
 35
 00:01:49,200 --> 00:01:52,160
-Speaker 3: Eh, ja. Det kan man säga.
+Eh, ja. Det kan man säga.
 
 36
 00:01:52,160 --> 00:01:53,480
-Speaker 5: Ja, oj då.
+Ja, oj då.
 
 37
 00:01:53,480 --> 00:01:56,280
@@ -172,11 +172,11 @@ sist och kanske jag vore...
 
 42
 00:02:07,104 --> 00:02:11,040
-Speaker 3: Förlåt, jag måste verkligen gå nu. Okej.
+Förlåt, jag måste verkligen gå nu. Okej.
 
 43
 00:02:13,728 --> 00:02:16,356
-Speaker 2: 1. Något!
+1. Något!
 
 44
 00:02:16,704 --> 00:02:18,604
@@ -184,7 +184,7 @@ Påbörjar öppnande av lucka.
 
 45
 00:02:18,604 --> 00:02:20,604
-Speaker 3: Det är då allgott!
+Det är då allgott!
 
 46
 00:02:20,604 --> 00:02:23,604
@@ -192,11 +192,11 @@ Oh! Välkomna!
 
 47
 00:02:23,604 --> 00:02:25,604
-Speaker 6: Hallå? Hi mamma!
+Hallå? Hi mamma!
 
 48
 00:02:25,604 --> 00:02:26,604
-Speaker 3: Hej mamma.
+Hej mamma.
 
 49
 00:02:26,604 --> 00:02:28,604
@@ -204,28 +204,28 @@ Gör något så att man drar här!
 
 50
 00:02:28,604 --> 00:02:31,604
-Speaker 2: Ja! Avluta utläget.
+Ja! Avluta utläget.
 
 51
 00:02:31,604 --> 00:02:33,604
-Speaker 3: Haha! Tack, tack, tack!
+Haha! Tack, tack, tack!
 
 52
 00:02:33,604 --> 00:02:35,604
-Speaker 2: Båse! Lucka!
+Båse! Lucka!
 
 53
 00:02:35,604 --> 00:02:41,032
-Speaker 6: Oh! Varma, jag tror att
+Oh! Varma, jag tror att
 det har hänt något. Inget.
 
 54
 00:02:41,032 --> 00:02:42,832
-Speaker 3: Va? Nej, det är jag.
+Va? Nej, det är jag.
 
 55
 00:02:42,832 --> 00:02:44,632
-Speaker 6: Alltså, aldrig har jag
+Alltså, aldrig har jag
 sett ni hade bråkat.
 
 56
@@ -239,7 +239,7 @@ Vad är det någonstans?
 
 58
 00:02:50,232 --> 00:02:51,832
-Speaker 4: Ja, vad ska hon säga?
+Ja, vad ska hon säga?
 
 59
 00:02:51,832 --> 00:02:56,032
@@ -248,7 +248,7 @@ helst i det oändliga världshavet.
 
 60
 00:02:56,032 --> 00:02:57,532
-Speaker 3: Jag är med Sara.
+Jag är med Sara.
 
 61
 00:02:57,532 --> 00:03:00,032
@@ -256,11 +256,11 @@ Bola dig, har du inga bola dig?
 
 62
 00:03:00,032 --> 00:03:03,032
-Speaker 6: Med gammal, gammel, gamal, mormor Sara?
+Med gammal, gammel, gamal, mormor Sara?
 
 63
 00:03:03,360 --> 00:03:05,360
-Speaker 3: ...om böter sällskap.
+...om böter sällskap.
 
 64
 00:03:05,360 --> 00:03:07,360
@@ -268,11 +268,11 @@ Snittchesket stitches.
 
 65
 00:03:07,360 --> 00:03:09,360
-Speaker 6: Vad sa hon? Jag hör inte riktigt det.
+Vad sa hon? Jag hör inte riktigt det.
 
 66
 00:03:09,360 --> 00:03:11,360
-Speaker 3: Han säger väldigt mycket.
+Han säger väldigt mycket.
 
 67
 00:03:11,360 --> 00:03:13,360
@@ -280,12 +280,12 @@ Han ska nog inte lyssna förra.
 
 68
 00:03:13,360 --> 00:03:15,360
-Speaker 6: Nej, det är väl bra att du
+Nej, det är väl bra att du
 har förstått det nu, älskling.
 
 69
 00:03:15,360 --> 00:03:17,360
-Speaker 2: Färberedda färd framåt.
+Färberedda färd framåt.
 
 70
 00:03:17,360 --> 00:03:21,360
@@ -293,7 +293,7 @@ Ja! Det är så man styr!
 
 71
 00:03:21,360 --> 00:03:25,360
-Speaker 6: Men du, för jag är klar med allt
+Men du, för jag är klar med allt
 inför advent-svierandet i kväll.
 
 72
@@ -315,42 +315,42 @@ Jag vet att du vill tro att pappa...
 
 76
 00:03:35,500 --> 00:03:38,500
-Speaker 3: Alltså, jag vet att han lever!
+Alltså, jag vet att han lever!
 
 77
 00:03:39,500 --> 00:03:42,500
-Speaker 6: Men när kommer du hem, älskling?
+Men när kommer du hem, älskling?
 
 78
 00:03:42,500 --> 00:03:45,500
-Speaker 3: Jag vet inte riktigt.
+Jag vet inte riktigt.
 
 79
 00:03:45,500 --> 00:03:48,500
-Speaker 4: Mm, det var det sista.
+Mm, det var det sista.
 Det var i alla fall hejligt, sant.
 
 80
 00:03:48,500 --> 00:03:51,500
-Speaker 6: Jag tror verkligen att det
+Jag tror verkligen att det
 kan bli en fin jul ändå.
 
 81
 00:03:51,500 --> 00:03:53,500
-Speaker 3: Tyvärr ju jul!
+Tyvärr ju jul!
 
 82
 00:03:54,720 --> 00:03:56,620
-Speaker 6: Vi ses i kväll då.
+Vi ses i kväll då.
 
 83
 00:03:56,620 --> 00:04:00,620
-Speaker 3: Eller mamma, jag tror inte
+Eller mamma, jag tror inte
 jag kommer hem på ett tag.
 
 84
 00:04:00,620 --> 00:04:02,620
-Speaker 6: Vänta, vänta.
+Vänta, vänta.
 
 85
 00:04:02,620 --> 00:04:03,620
@@ -362,16 +362,16 @@ Varför skulle du inte komma hem?
 
 87
 00:04:05,620 --> 00:04:07,620
-Speaker 3: Inte ett o-fuck.
+Inte ett o-fuck.
 
 88
 00:04:07,620 --> 00:04:10,620
-Speaker 6: Vad jag sa, jag hör verkligen ner.
+Vad jag sa, jag hör verkligen ner.
 Jättedåligt.
 
 89
 00:04:10,620 --> 00:04:15,620
-Speaker 3: Jag tror att hon håller på att bli,
+Jag tror att hon håller på att bli,
 du vet, snurrig.
 
 90
@@ -385,7 +385,7 @@ jag tog hand om er några dagar.
 
 92
 00:04:20,256 --> 00:04:24,196
-Speaker 6: Ja, om det är vad du vill så... Sista!
+Ja, om det är vad du vill så... Sista!
 
 93
 00:04:25,248 --> 00:04:26,248
@@ -393,7 +393,7 @@ Hej då hjärtat.
 
 94
 00:04:26,248 --> 00:04:27,248
-Speaker 3: Håll mig djur!
+Håll mig djur!
 
 95
 00:04:27,248 --> 00:04:31,248
@@ -438,7 +438,7 @@ Wow!
 
 105
 00:04:54,912 --> 00:04:57,412
-Speaker 4: Haha! Jaha!
+Haha! Jaha!
 
 106
 00:04:58,848 --> 00:05:05,748
@@ -447,7 +447,7 @@ fiskar i en enda blänkande, bubblande rör.
 
 107
 00:05:06,748 --> 00:05:09,640
-Speaker 3: Varma! Vi frågar dem om vägen.
+Varma! Vi frågar dem om vägen.
 
 108
 00:05:09,640 --> 00:05:10,840
@@ -463,12 +463,12 @@ Slå på översättningsknappen såklart!
 
 111
 00:05:17,320 --> 00:05:20,720
-Speaker 2: Aktiverar översätning av
+Aktiverar översätning av
 icke-männskliga språk.
 
 112
 00:05:20,720 --> 00:05:23,440
-Speaker 3: Sådeng! Kommer vi ihåg, gillar jag?
+Sådeng! Kommer vi ihåg, gillar jag?
 
 113
 00:05:23,440 --> 00:05:26,480
@@ -477,7 +477,7 @@ som vi hade på vägen ner.
 
 114
 00:05:26,480 --> 00:05:30,560
-Speaker 1: Vi träffade en jättebleckfiskan,
+Vi träffade en jättebleckfiskan,
 var helt logg och men...
 
 115
@@ -502,7 +502,7 @@ Vi undrar om ni...
 
 120
 00:05:53,312 --> 00:05:54,812
-Speaker 3: Och vad med gärna då?
+Och vad med gärna då?
 
 121
 00:05:56,112 --> 00:05:58,612
@@ -570,12 +570,12 @@ Våra vetning!
 
 136
 00:06:50,196 --> 00:06:54,196
-Speaker 4: Fiskstimmet svebar bort som
+Fiskstimmet svebar bort som
 ett stort glitterande mån.
 
 137
 00:06:55,196 --> 00:06:57,196
-Speaker 3: Vi måste ju efter dem!
+Vi måste ju efter dem!
 
 138
 00:06:57,196 --> 00:06:59,196
@@ -587,12 +587,12 @@ Gass? Ja, gas! Och där kanske om jag...
 
 140
 00:07:07,568 --> 00:07:11,568
-Speaker 4: Men gasen i botten rejser
+Men gasen i botten rejser
 Valma och Sara i fatt stimet.
 
 141
 00:07:11,568 --> 00:07:13,568
-Speaker 3: Stippa bäran!
+Stippa bäran!
 
 142
 00:07:19,872 --> 00:07:21,772
@@ -604,20 +604,20 @@ Var? Där, på botten.
 
 144
 00:07:25,728 --> 00:07:27,628
-Speaker 7: Och kan det vara ett frag, tror du?
+Och kan det vara ett frag, tror du?
 
 145
 00:07:28,628 --> 00:07:32,628
-Speaker 4: Ja, på botten ligger en stor
+Ja, på botten ligger en stor
 båt som har fungerat en gång.
 
 146
 00:07:33,696 --> 00:07:36,036
-Speaker 3: Allé. Buss!
+Allé. Buss!
 
 147
 00:07:37,536 --> 00:07:40,196
-Speaker 7: Nej, nej, nejd inte din pappas huvud.
+Nej, nej, nejd inte din pappas huvud.
 
 148
 00:07:40,196 --> 00:07:42,196
@@ -625,7 +625,7 @@ Det är en trålare!
 
 149
 00:07:42,196 --> 00:07:46,876
-Speaker 3: Som var ett gigantiskt fartyg
+Som var ett gigantiskt fartyg
 som tömde haven på fisk.
 
 150
@@ -638,7 +638,7 @@ Vad är det som händer?
 
 152
 00:07:53,164 --> 00:07:56,164
-Speaker 4: Plötsligt tex helibedits
+Plötsligt tex helibedits
 utö av ett stort ned.
 
 153
@@ -653,7 +653,7 @@ ett ena silvaglänsande kaos.
 
 155
 00:08:05,164 --> 00:08:07,164
-Speaker 3: Jag tror vi sitter fast.
+Jag tror vi sitter fast.
 
 156
 00:08:07,164 --> 00:08:09,164
@@ -677,7 +677,7 @@ Ja, nej! Hörrni!
 
 161
 00:08:32,160 --> 00:08:37,060
-Speaker 1: Ja, de hinner ju inte ens lösa ett
+Ja, de hinner ju inte ens lösa ett
 problem innan de fastnar i nästa.
 
 162
