@@ -20,13 +20,18 @@ const TYPES = {
   '.vtt': 'text/vtt; charset=utf-8',
 };
 
+// What can change: browsers always check, but Cloudflare answers them for 5 minutes, so a new episode takes at most that to appear.
+const CACHE_SHORT = 'public, max-age=0, s-maxage=300';
+// Audio is large and doesn't change; let the browser and Cloudflare keep it for a day.
+const CACHE_AUDIO = 'public, max-age=86400';
+
 const isMedia = (name) => !name.startsWith('.') && path.extname(name).toLowerCase() in TYPES;
 
-function sendText(req, res, status, type, body) {
+function sendText(req, res, status, type, body, cache = 'no-cache') {
   res.writeHead(status, {
     'Content-Type': `${type}; charset=utf-8`,
     'Content-Length': Buffer.byteLength(body),
-    'Cache-Control': 'no-cache',
+    'Cache-Control': cache,
   });
   res.end(req.method === 'HEAD' ? undefined : body);
 }
@@ -56,7 +61,7 @@ async function sendFile(req, res, file, type, cache) {
 async function sendListing(req, res) {
   const names = (await fs.promises.readdir(FILES)).filter(isMedia).sort();
   const links = names.map((n) => `<li><a href="${encodeURIComponent(n)}">${n.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</a></li>`);
-  sendText(req, res, 200, 'text/html', `<!doctype html><title>files</title><ul>\n${links.join('\n')}\n</ul>\n`);
+  sendText(req, res, 200, 'text/html', `<!doctype html><title>files</title><ul>\n${links.join('\n')}\n</ul>\n`, CACHE_SHORT);
 }
 
 async function handle(req, res) {
@@ -71,15 +76,14 @@ async function handle(req, res) {
     return sendText(req, res, 400, 'text/plain', 'Bad request\n');
   }
   if (url === '/' || url === '/player.html')
-    return sendFile(req, res, path.join(ROOT, 'player.html'), 'text/html; charset=utf-8', 'no-cache');
+    return sendFile(req, res, path.join(ROOT, 'player.html'), 'text/html; charset=utf-8', CACHE_SHORT);
   if (url === '/files/') return sendListing(req, res);
 
   // A single plain file name inside files/, so there is no path to traverse.
   const name = url.match(/^\/files\/([^/\\\0]+)$/)?.[1];
   if (name && isMedia(name)) {
     const type = TYPES[path.extname(name).toLowerCase()];
-    // Audio is large and doesn't change; let the browser and Cloudflare keep it for a day.
-    return sendFile(req, res, path.join(FILES, name), type, /^audio/.test(type) ? 'public, max-age=86400' : 'no-cache');
+    return sendFile(req, res, path.join(FILES, name), type, /^audio/.test(type) ? CACHE_AUDIO : CACHE_SHORT);
   }
   sendText(req, res, 404, 'text/plain', 'Not found\n');
 }
