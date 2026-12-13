@@ -1,0 +1,13 @@
+[Unit]
+Description=Julkalendern Player refresh (git pull, optional UPnP mapping)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=PORT=5134
+# yes = also open PORT on the router. Not needed behind a Cloudflare tunnel, and it would bypass it.
+Environment=UPNP=no
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=/opt/julkalendern-player/conf/refresh.sh
+TimeoutStartSec=15min

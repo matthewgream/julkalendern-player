@@ -4,6 +4,10 @@ A small offline player for learning Swedish with Sveriges Radio's *Julkalendern*
 
 **The subtitles are already made.** As of 13 December 2026, Swedish and English subtitles for episodes 1–11 are included in `files/`, so to use the player you don't need to generate anything. The series runs to 24 December, and later episodes are added as they come out.
 
+## Online
+
+Use it in your browser at **<https://julkalendern.branna.net/>**, with nothing to install. To run it on your own computer instead, see below.
+
 ## Quick start: Windows / Mac
 
 | | Windows | Mac |
