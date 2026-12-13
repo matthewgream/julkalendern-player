@@ -1,0 +1,58 @@
+# Julkalendern Player
+
+A small offline player for learning Swedish with Sveriges Radio's *Julkalendern* (2026: *Djuphavsjul*). It plays an episode's audio and shows the Swedish and English subtitles side by side, highlighting each line as it's spoken.
+
+## 1. Make the subtitles
+
+Each episode needs three files with the same base name:
+
+| File | What it is |
+| --- | --- |
+| `<episode>.mp3` | The audio, downloaded from Sveriges Radio |
+| `<episode>.srt` | Swedish subtitles |
+| `<episode>_translated_en.srt` | English translation |
+
+**Generate the Swedish subtitles.** Upload the mp3 to [SubtitleKit › Generate Subtitles](https://subtitlekit.com/en/generate-subtitles/) and set the language to Swedish. Keep the tab open while it transcribes.
+
+![Transcribing an episode in SubtitleKit](subtitles-generator.jpg)
+
+When it's done, click **Download SRT** to save `<episode>.srt`.
+
+![Finished Swedish transcription](subtitles-generated.jpg)
+
+**Translate to English.** Click **Translate → Open in the translator**, set the target language to English, and download the result as `<episode>_translated_en.srt`. The timings stay the same, so each English line pairs with its Swedish line.
+
+![Translating the subtitles to English](subtitles-translator.jpg)
+
+Machine transcription isn't perfect: expect the odd misheard word or name in both languages.
+
+## 2. Play
+
+1. Put each episode's three files in the `files/` folder.
+2. Double-click **`player.bat`**. It starts a small local web server (reachable only from this PC) and opens `player.html` in your browser. Requires Python (`py`).
+3. Pick an episode.
+
+The episode list groups the files automatically and sorts them by episode number. Each card shows whether you've finished the episode, where to resume, or which files are missing. Refresh the page after adding new files.
+
+![Episode list](player-listing.jpg)
+
+The episode page shows the current line large at the top, with the full transcript below. Click any line to jump to it.
+
+![Playing an episode with Swedish and English subtitles](player-episode.jpg)
+
+| Control | Key |
+| --- | --- |
+| Play / pause | Space |
+| Previous / next line | ← / → |
+| Replay current line | R |
+| Blur English (hover to peek) | E |
+| Playback speed (0.6×–1.25×) | — |
+| Pause after each line | — |
+
+Your position in each episode and your settings are saved in the browser.
+
+To stop the server, close the minimized **Julkalendern server** window.
+
+### Without the launcher
+
+If you open `player.html` directly from disk, the browser won't let it list the `files/` folder. Click **Choose the “files” folder…** to pick it (Chrome or Edge).
