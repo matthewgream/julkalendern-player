@@ -1,0 +1,2 @@
+# The Mac launcher must keep Unix line endings or it won't run
+*.command text eol=lf

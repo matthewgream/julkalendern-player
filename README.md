@@ -2,6 +2,16 @@
 
 A small offline player for learning Swedish with Sveriges Radio's *Julkalendern* (2026: *Djuphavsjul*). It plays an episode's audio and shows the Swedish and English subtitles side by side, highlighting each line as it's spoken.
 
+## Quick start: Windows / Mac
+
+| | Windows | Mac |
+| --- | --- | --- |
+| **Start** | Double-click `player.bat` | Double-click `player.command` |
+| **Needs** | [Python 3](https://www.python.org/downloads/) (with the `py` launcher) | [Python 3](https://www.python.org/downloads/), or run `xcode-select --install` |
+| **Stop** | Close the minimized **Julkalendern server** window | Close the Terminal window |
+
+**Mac, first time:** macOS may block `player.command` because it was downloaded from the internet. If so, go to **System Settings → Privacy & Security** and click **Open Anyway**. If it still won't open, open Terminal, type `bash ` (with a space), drag `player.command` into the window and press Return.
+
 ## 1. Make the subtitles
 
 Each episode needs three files with the same base name:
@@ -29,7 +39,7 @@ Machine transcription isn't perfect: expect the odd misheard word or name in bot
 ## 2. Play
 
 1. Put each episode's three files in the `files/` folder.
-2. Double-click **`player.bat`**. It starts a small local web server (reachable only from this PC) and opens `player.html` in your browser. Requires Python (`py`).
+2. Double-click **`player.bat`** (Windows) or **`player.command`** (Mac). It starts a small local web server (reachable only from your computer) and opens `player.html` in your browser.
 3. Pick an episode.
 
 The episode list groups the files automatically and sorts them by episode number. Each card shows whether you've finished the episode, where to resume, or which files are missing. Refresh the page after adding new files.
@@ -50,8 +60,6 @@ The episode page shows the current line large at the top, with the full transcri
 | Pause after each line | — |
 
 Your position in each episode and your settings are saved in the browser.
-
-To stop the server, close the minimized **Julkalendern server** window.
 
 ### Without the launcher
 
