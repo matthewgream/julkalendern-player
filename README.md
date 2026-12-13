@@ -8,7 +8,7 @@ A small offline player for learning Swedish with Sveriges Radio's *Julkalendern*
 
 Use it in your browser at **<https://julkalendern.branna.net/>**, with nothing to install. To run it on your own computer instead, see below.
 
-## Quick start: Windows / Mac
+## Windows / Mac
 
 | | Windows | Mac |
 | --- | --- | --- |
