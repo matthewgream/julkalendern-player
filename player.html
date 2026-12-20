@@ -45,6 +45,7 @@ table{width:100%;border-collapse:collapse;margin:12px 0 40vh}
 td{vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}
 td.t{color:var(--muted);font-size:13px;line-height:24px;white-space:nowrap;width:1%}
 td .sv{color:var(--sv)} td .en{color:var(--en)}
+.sideBySide .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 tr.cur td{background:var(--hi)}
 .help{color:var(--muted);font-size:13px;margin-top:6px}
 @media (max-width:600px){td.t{display:none}#now .sv{font-size:1.3em}}
@@ -72,6 +73,7 @@ tr.cur td{background:var(--hi)}
       <label>Speed <select id="rate"><option>0.6</option><option>0.75</option><option>0.9</option><option selected>1</option><option>1.25</option></select></label>
       <label><input type="checkbox" id="hideEn"> Blur English (hover to peek)</label>
       <label><input type="checkbox" id="pauseEach"> Pause after each line</label>
+      <label><input type="checkbox" id="sideBySide"> Side by side</label>
     </div>
     <div id="now"><div class="sv"></div><div class="en"></div></div>
     <div class="help">Keys: Space play/pause · ← / → previous/next line · R replay line · E blur English · Click any line to jump there.</div>
@@ -215,7 +217,7 @@ function build(sv,en){
   const tb=$('list');tb.innerHTML='';
   cues.forEach((c,i)=>{
     const tr=document.createElement('tr');
-    tr.innerHTML=`<td class="t">${fmt(c.start)}</td><td><div class="sv"></div><div class="en"></div></td>`;
+    tr.innerHTML=`<td class="t">${fmt(c.start)}</td><td><div class="pair"><div class="sv"></div><div class="en"></div></div></td>`;
     tr.querySelector('.sv').textContent=c.text;tr.querySelector('.en').textContent=c.en;
     tr.onclick=()=>{seekTo(i);audio.play()};
     tb.appendChild(tr);c.row=tr;
@@ -252,7 +254,13 @@ $('replay').onclick=replay;
 $('rate').onchange=e=>{audio.playbackRate=+e.target.value;store.set('rate',e.target.value)};
 $('hideEn').onchange=e=>{document.body.classList.toggle('hideEn',e.target.checked);store.set('hideEn',e.target.checked)};
 $('pauseEach').onchange=e=>store.set('pauseEach',e.target.checked);
+$('sideBySide').onchange=e=>{
+  document.body.classList.toggle('sideBySide',e.target.checked);store.set('sideBySide',e.target.checked);
+  // row heights change, so keep the current line in view
+  if(cur>=0&&cues[cur]){const m=document.querySelector('main');m.scrollTop=cues[cur].row.offsetTop-m.clientHeight/3}
+};
 $('rate').value=store.get('rate','1');
+if(store.get('sideBySide',false)){$('sideBySide').checked=true;document.body.classList.add('sideBySide')}
 if(store.get('hideEn',false)){$('hideEn').checked=true;document.body.classList.add('hideEn')}
 $('pauseEach').checked=store.get('pauseEach',false);
 document.addEventListener('keydown',e=>{
