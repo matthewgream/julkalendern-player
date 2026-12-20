@@ -45,7 +45,9 @@ table{width:100%;border-collapse:collapse;margin:12px 0 40vh}
 td{vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}
 td.t{color:var(--muted);font-size:13px;line-height:24px;white-space:nowrap;width:1%}
 td .sv{color:var(--sv)} td .en{color:var(--en)}
-.sideBySide .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.sideBySide .pair>div{display:inline} .sideBySide .pair .en{margin-left:.9em}
+.sideBySide.columned .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px} .sideBySide.columned .pair .en{margin-left:0}
+label:has(input:disabled){opacity:.45}
 tr.cur td{background:var(--hi)}
 .help{color:var(--muted);font-size:13px;margin-top:6px}
 @media (max-width:600px){td.t{display:none}#now .sv{font-size:1.3em}}
@@ -74,6 +76,7 @@ tr.cur td{background:var(--hi)}
       <label><input type="checkbox" id="hideEn"> Blur English (hover to peek)</label>
       <label><input type="checkbox" id="pauseEach"> Pause after each line</label>
       <label><input type="checkbox" id="sideBySide"> Side by side</label>
+      <label><input type="checkbox" id="columned"> Columned</label>
     </div>
     <div id="now"><div class="sv"></div><div class="en"></div></div>
     <div class="help">Keys: Space play/pause · ← / → previous/next line · R replay line · E blur English · Click any line to jump there.</div>
@@ -254,13 +257,19 @@ $('replay').onclick=replay;
 $('rate').onchange=e=>{audio.playbackRate=+e.target.value;store.set('rate',e.target.value)};
 $('hideEn').onchange=e=>{document.body.classList.toggle('hideEn',e.target.checked);store.set('hideEn',e.target.checked)};
 $('pauseEach').onchange=e=>store.set('pauseEach',e.target.checked);
-$('sideBySide').onchange=e=>{
-  document.body.classList.toggle('sideBySide',e.target.checked);store.set('sideBySide',e.target.checked);
+function applyLayout(){
+  const side=$('sideBySide').checked,col=$('columned').checked;
+  document.body.classList.toggle('sideBySide',side);document.body.classList.toggle('columned',col);
+  $('columned').disabled=!side; // columns only apply to side by side
   // row heights change, so keep the current line in view
   if(cur>=0&&cues[cur]){const m=document.querySelector('main');m.scrollTop=cues[cur].row.offsetTop-m.clientHeight/3}
-};
+}
+for(const id of ['sideBySide','columned']){
+  $(id).checked=store.get(id,false);
+  $(id).onchange=e=>{store.set(id,e.target.checked);applyLayout()};
+}
+applyLayout();
 $('rate').value=store.get('rate','1');
-if(store.get('sideBySide',false)){$('sideBySide').checked=true;document.body.classList.add('sideBySide')}
 if(store.get('hideEn',false)){$('hideEn').checked=true;document.body.classList.add('hideEn')}
 $('pauseEach').checked=store.get('pauseEach',false);
 document.addEventListener('keydown',e=>{

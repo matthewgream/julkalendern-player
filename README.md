@@ -39,7 +39,8 @@ The episode page shows the current line large at the top, with the full transcri
 | Blur English (hover to peek) | E |
 | Playback speed (0.6×–1.25×) | — |
 | Pause after each line | — |
-| Side by side (English beside the Swedish instead of underneath) | — |
+| Side by side (English after the Swedish instead of underneath) | — |
+| Columned (with side by side: line the English up in its own column) | — |
 
 Your position in each episode and your settings are saved in the browser.
 
