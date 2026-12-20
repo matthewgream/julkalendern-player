@@ -1,6 +1,6 @@
 # Julkalendern Player
 
-A small offline player for learning Swedish with Sveriges Radio's *Julkalendern* (2026: *Djuphavsjul*). It plays an episode's audio and shows the Swedish and English subtitles side by side, highlighting each line as it's spoken.
+A small offline player for learning Swedish with Sveriges Radio's *Julkalendern* (2026: *Djuphavsjul*). It plays an episode's audio and shows each Swedish subtitle with its English translation directly underneath, highlighting each line as it's spoken.
 
 **The subtitles are already made.** As of 13 December 2026, Swedish and English subtitles for episodes 1–11 are included in `files/`, so to use the player you don't need to generate anything. The series runs to 24 December, and later episodes are added as they come out.
 

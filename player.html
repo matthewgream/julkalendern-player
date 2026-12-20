@@ -38,13 +38,13 @@ audio{width:100%;margin-top:8px}
 #now{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-height:110px}
 #now .sv{color:var(--sv);font-size:1.55em;font-weight:600}
 #now .en{color:var(--en);font-size:1.15em;margin-top:6px}
-.hideEn #now .en,.hideEn td.en{filter:blur(6px)}
-.hideEn #now .en:hover,.hideEn td.en:hover{filter:none}
+.hideEn #now .en,.hideEn td .en{filter:blur(6px)}
+.hideEn #now .en:hover,.hideEn td .en:hover{filter:none}
 main{flex:1;min-height:0;overflow-y:auto;padding:0 16px;position:relative}
 table{width:100%;border-collapse:collapse;margin:12px 0 40vh}
 td{vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--line);cursor:pointer}
-td.t{color:var(--muted);font-size:13px;white-space:nowrap;width:1%}
-td.sv{color:var(--sv)} td.en{color:var(--en)}
+td.t{color:var(--muted);font-size:13px;line-height:24px;white-space:nowrap;width:1%}
+td .sv{color:var(--sv)} td .en{color:var(--en)}
 tr.cur td{background:var(--hi)}
 .help{color:var(--muted);font-size:13px;margin-top:6px}
 @media (max-width:600px){td.t{display:none}#now .sv{font-size:1.3em}}
@@ -215,8 +215,8 @@ function build(sv,en){
   const tb=$('list');tb.innerHTML='';
   cues.forEach((c,i)=>{
     const tr=document.createElement('tr');
-    tr.innerHTML=`<td class="t">${fmt(c.start)}</td><td class="sv"></td><td class="en"></td>`;
-    tr.children[1].textContent=c.text;tr.children[2].textContent=c.en;
+    tr.innerHTML=`<td class="t">${fmt(c.start)}</td><td><div class="sv"></div><div class="en"></div></td>`;
+    tr.querySelector('.sv').textContent=c.text;tr.querySelector('.en').textContent=c.en;
     tr.onclick=()=>{seekTo(i);audio.play()};
     tb.appendChild(tr);c.row=tr;
   });
